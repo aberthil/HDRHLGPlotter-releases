@@ -67,9 +67,9 @@ Defaults: **Light (madMeasure)**, overlays on, plots beside the source.
 
 | | |
 |--|--|
-| **Latest Setup** | [HDRHLGPlotter-1.0.0-Setup.exe](https://github.com/aberthil/HDRHLGPlotter-releases/releases/latest/download/HDRHLGPlotter-1.0.0-Setup.exe) |
+| **Latest Setup** | [HDRHLGPlotter-1.0.1-Setup.exe](https://github.com/aberthil/HDRHLGPlotter-releases/releases/latest/download/HDRHLGPlotter-1.0.1-Setup.exe) |
 | **All versions** | [Releases](https://github.com/aberthil/HDRHLGPlotter-releases/releases) |
-| **SHA-256** | [HDRHLGPlotter-1.0.0-Setup.exe.sha256](https://github.com/aberthil/HDRHLGPlotter-releases/releases/latest/download/HDRHLGPlotter-1.0.0-Setup.exe.sha256) |
+| **SHA-256** | [HDRHLGPlotter-1.0.1-Setup.exe.sha256](https://github.com/aberthil/HDRHLGPlotter-releases/releases/latest/download/HDRHLGPlotter-1.0.1-Setup.exe.sha256) |
 
 > Prefer the **latest** tag always:  
 > https://github.com/aberthil/HDRHLGPlotter-releases/releases/latest
@@ -89,6 +89,10 @@ Installs to `C:\DolbyVisionScripts\HDRHLGPlotter` by default. Settings / Pushove
 ---
 
 ## What's New
+
+### v1.0.1
+
+Measure progress updates about once a second on long files (file-read fallback while madMeasure stdout is silent).
 
 ### v1.0.0
 
